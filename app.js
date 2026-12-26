@@ -136,7 +136,7 @@ function page() {
   manPage();
   $('tracts').hidden = !les.tracts; $('trl').innerHTML = (les.tracts || []).map(q => `<div><dt>${esc(lat(q[0]))}</dt><dd>${esc(lat(q[1]))}</dd></div>`).join('');
   $('tell').textContent = lat(les.tell); $('causes').textContent = les.causes;
-  $('refs').innerHTML = les.refs.map(r => { const q = Q.REFS[r], u = q[4].startsWith('PMID') ? 'https://pubmed.ncbi.nlm.nih.gov/' + q[4].slice(5) + '/' : 'https://doi.org/' + q[4].replace(/\(/g, '%28').replace(/\)/g, '%29'); return `<li><a href="${u}">${esc(q[2])}</a><span>${esc(q[0])}. ${esc(q[3])}, ${q[1]}.${q[5] === 'c' ? ' Citation confirmed; abstract not read.' : q[5] === 'f' ? ' Read in full.' : ''}</span></li>`; }).join('');
+  $('refs').innerHTML = les.refs.map(r => { const q = Q.REFS[r], u = q[4].startsWith('PMID') ? 'https://pubmed.ncbi.nlm.nih.gov/' + q[4].slice(5) + '/' : 'https://doi.org/' + q[4].replace(/\(/g, '%28').replace(/\)/g, '%29'); return `<li><a href="${u}">${esc(q[2])}</a><span>${esc(q[0])}. ${esc(q[3])}, ${q[1]}.</span></li>`; }).join('');
 }
 /* which form of the lesion the animation shows; a HINTS case has its own */
 function forms() {

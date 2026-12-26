@@ -44,7 +44,7 @@ node tests/behavior.test.js
 
 ## Limits
 
-Lesions are typical textbook forms. Nerve palsies and BPPV are simulated; brain lesion patterns are set from published descriptions. Twelve key papers were read in full and are marked in the reference lists; most of the others were read as abstracts. The page footer has the full list of limits.
+Lesions are typical textbook forms. Nerve palsies and BPPV are simulated; brain lesion patterns are set from published descriptions. The page footer has the full list of limits.
 
 ## Copyright and reuse
 
