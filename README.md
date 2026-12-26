@@ -46,9 +46,11 @@ node tests/behavior.test.js
 
 Lesions are typical textbook forms. Nerve palsies and BPPV are simulated; brain lesion patterns are set from published descriptions. Twelve key papers were read in full and are marked in the reference lists; most of the others were read as abstracts. The page footer has the full list of limits.
 
-## Copyright and credits
+## Copyright and reuse
 
-Copyright © 2026 Shervin Badihian. Some files hold both code and content, so the split is by kind of material:
+This educational resource was developed with AI-assisted content creation and software development.
+
+© 2026 Shervin Badihian. Open for reuse. Some files hold both code and content, so the split is by kind of material:
 
 | Material | License |
 | --- | --- |
